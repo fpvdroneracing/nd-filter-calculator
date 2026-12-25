@@ -1,0 +1,274 @@
+{
+  "source": "Result lines shown by the calculator on fpvdrone.racing/tools/nd-filter-calculator for these inputs",
+  "captured": "2026-12-25",
+  "cases": [
+    {
+      "id": "nd-default",
+      "locale": "en",
+      "input": {
+        "mode": "known",
+        "fps": 30,
+        "angle": 180,
+        "shutterDenominator": 2000
+      },
+      "rows": [
+        {
+          "label": "Target shutter speed",
+          "value": "1/60"
+        },
+        {
+          "label": "Stops of light to remove",
+          "value": "5.1 stops"
+        },
+        {
+          "label": "Recommended filter",
+          "value": "ND32 — 5 stops"
+        },
+        {
+          "label": "Shutter speed with this filter",
+          "value": "1/63"
+        },
+        {
+          "label": "Weaker filter",
+          "value": "ND16 — 4 stops"
+        },
+        {
+          "label": "Stronger filter",
+          "value": "ND64 — 6 stops"
+        }
+      ],
+      "message": null,
+      "notes": []
+    },
+    {
+      "id": "nd-light",
+      "locale": "en",
+      "input": {
+        "mode": "light",
+        "fps": 30,
+        "angle": 180,
+        "light": "sun",
+        "aperture": 2.8,
+        "iso": 100
+      },
+      "rows": [
+        {
+          "label": "Target shutter speed",
+          "value": "1/60"
+        },
+        {
+          "label": "Estimated shutter without a filter",
+          "value": "1/4180"
+        },
+        {
+          "label": "Stops of light to remove",
+          "value": "6.1 stops"
+        },
+        {
+          "label": "Recommended filter",
+          "value": "ND64 — 6 stops"
+        },
+        {
+          "label": "Shutter speed with this filter",
+          "value": "1/65"
+        },
+        {
+          "label": "Weaker filter",
+          "value": "ND32 — 5 stops"
+        },
+        {
+          "label": "Stronger filter",
+          "value": "ND128 — 7 stops"
+        }
+      ],
+      "message": null,
+      "notes": []
+    },
+    {
+      "id": "nd-24fps-slow",
+      "locale": "en",
+      "input": {
+        "mode": "known",
+        "fps": 24,
+        "shutterDenominator": 50
+      },
+      "rows": [
+        {
+          "label": "Target shutter speed",
+          "value": "1/48"
+        },
+        {
+          "label": "Stops of light to remove",
+          "value": "0.1 stops"
+        }
+      ],
+      "message": null,
+      "notes": [
+        "No ND filter needed: your shutter is already within a third of a stop of the target."
+      ]
+    },
+    {
+      "id": "nd-snow-iso400",
+      "locale": "en",
+      "input": {
+        "mode": "light",
+        "fps": 24,
+        "light": "snow",
+        "aperture": 1.7,
+        "iso": 400
+      },
+      "rows": [
+        {
+          "label": "Target shutter speed",
+          "value": "1/48"
+        },
+        {
+          "label": "Estimated shutter without a filter",
+          "value": "1/90707"
+        },
+        {
+          "label": "Stops of light to remove",
+          "value": "10.9 stops"
+        }
+      ],
+      "message": null,
+      "notes": [
+        "More than ND1000 is needed. Stack filters or lower the frame rate."
+      ]
+    },
+    {
+      "id": "nd-default",
+      "locale": "ro",
+      "input": {
+        "mode": "known",
+        "fps": 30,
+        "angle": 180,
+        "shutterDenominator": 2000
+      },
+      "rows": [
+        {
+          "label": "Timp de expunere țintă",
+          "value": "1/60"
+        },
+        {
+          "label": "Stopuri de lumină de eliminat",
+          "value": "5,1 stopuri"
+        },
+        {
+          "label": "Filtru recomandat",
+          "value": "ND32 — 5 stopuri"
+        },
+        {
+          "label": "Timp de expunere cu acest filtru",
+          "value": "1/63"
+        },
+        {
+          "label": "Filtru mai slab",
+          "value": "ND16 — 4 stopuri"
+        },
+        {
+          "label": "Filtru mai puternic",
+          "value": "ND64 — 6 stopuri"
+        }
+      ],
+      "message": null,
+      "notes": []
+    },
+    {
+      "id": "nd-light",
+      "locale": "ro",
+      "input": {
+        "mode": "light",
+        "fps": 30,
+        "angle": 180,
+        "light": "sun",
+        "aperture": 2.8,
+        "iso": 100
+      },
+      "rows": [
+        {
+          "label": "Timp de expunere țintă",
+          "value": "1/60"
+        },
+        {
+          "label": "Timp de expunere estimat fără filtru",
+          "value": "1/4180"
+        },
+        {
+          "label": "Stopuri de lumină de eliminat",
+          "value": "6,1 stopuri"
+        },
+        {
+          "label": "Filtru recomandat",
+          "value": "ND64 — 6 stopuri"
+        },
+        {
+          "label": "Timp de expunere cu acest filtru",
+          "value": "1/65"
+        },
+        {
+          "label": "Filtru mai slab",
+          "value": "ND32 — 5 stopuri"
+        },
+        {
+          "label": "Filtru mai puternic",
+          "value": "ND128 — 7 stopuri"
+        }
+      ],
+      "message": null,
+      "notes": []
+    },
+    {
+      "id": "nd-24fps-slow",
+      "locale": "ro",
+      "input": {
+        "mode": "known",
+        "fps": 24,
+        "shutterDenominator": 50
+      },
+      "rows": [
+        {
+          "label": "Timp de expunere țintă",
+          "value": "1/48"
+        },
+        {
+          "label": "Stopuri de lumină de eliminat",
+          "value": "0,1 stopuri"
+        }
+      ],
+      "message": null,
+      "notes": [
+        "Nu ai nevoie de filtru ND: timpul tău de expunere este deja la o treime de stop de țintă."
+      ]
+    },
+    {
+      "id": "nd-snow-iso400",
+      "locale": "ro",
+      "input": {
+        "mode": "light",
+        "fps": 24,
+        "light": "snow",
+        "aperture": 1.7,
+        "iso": 400
+      },
+      "rows": [
+        {
+          "label": "Timp de expunere țintă",
+          "value": "1/48"
+        },
+        {
+          "label": "Timp de expunere estimat fără filtru",
+          "value": "1/90707"
+        },
+        {
+          "label": "Stopuri de lumină de eliminat",
+          "value": "10,9 stopuri"
+        }
+      ],
+      "message": null,
+      "notes": [
+        "Ai nevoie de mai mult de ND1000. Combină filtre sau scade rata de cadre."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "nd-filter-calculator",
+  "version": "1.0.0",
+  "description": "ND filter calculator for drone video: the filter that gives the 180° rule shutter speed at your frame rate. TypeScript, tested, EN + RO.",
+  "type": "module",
+  "license": "MIT",
+  "author": "fpvdrone.racing (https://fpvdrone.racing/)",
+  "homepage": "https://fpvdrone.racing/tools/nd-filter-calculator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fpvdroneracing/nd-filter-calculator.git"
+  },
+  "bugs": "https://github.com/fpvdroneracing/nd-filter-calculator/issues",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "drone",
+    "fpv",
+    "nd-filter",
+    "calculator",
+    "videography",
+    "typescript"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3",
+    "vitest": "4.1.9"
+  }
+}
